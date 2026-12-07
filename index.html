@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TV Show Finder</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>TV Show Finder</h1>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="#discover">Discover Shows</a>
+        </nav>
+    </header>
+
+    <main id="discover">
+
+        <section class="search-section" aria-label="Search television shows">
+            <form id="searchForm">
+                <label for="searchInput">Search TV Shows</label>
+                <div class="search-bar">
+                    <input type="search" id="searchInput"
+                        placeholder="Search TV shows..." required>
+                    <button type="submit">Search</button>
+                </div>
+            </form>
+
+            <div class="filters">
+                <div>
+                    <label for="genreFilter">Genre:</label>
+                    <select id="genreFilter">
+                        <option value="All">All</option>
+                        <option value="Comedy">Comedy</option>
+                        <option value="Drama">Drama</option>
+                        <option value="Action">Action</option>
+                        <option value="Romance">Romance</option>
+                        <option value="Horror">Horror</option>
+                        <option value="Science-Fiction">Science Fiction</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="sortRating">Sort:</label>
+                    <select id="sortRating">
+                        <option value="default">Default</option>
+                        <option value="high">Highest Rating</option>
+                        <option value="low">Lowest Rating</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>TV Show Results</h2>
+            <p id="status" role="status" aria-live="polite">
+                Search for a television show to get started.
+            </p>
+            <div id="showResults" class="show-grid"></div>
+        </section>
+
+        <section id="detailsSection">
+            <h2>Selected Show Details</h2>
+            <div id="showDetails">
+                <p>Select a show to view more information.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>TV Show Finder | Capstone Project</p>
+        <p>Data provided by
+            <a href="https://www.tvmaze.com/">TVMaze</a>
+        </p>
+    </footer>
+
+</body>
+</html>
